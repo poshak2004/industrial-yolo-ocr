@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# YOLO outputs
+runs/
+datasets/
+*.pt
+
+# Raw + generated data
+data/raw/
+data/images/
+data/labels/
+
+# Archives
+archive/
+
+# OS files
+.DS_Store
+
+# Zips
+*.zip
